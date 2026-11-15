@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"19397039bd211160","type":"file","file":"Rocket/Control systems.md","x":-480,"y":-260,"width":400,"height":980},
+		{"id":"e18f2d9d683753b5","type":"file","file":"Rocket/Parameters & design.md","x":-60,"y":-260,"width":400,"height":1340},
+		{"id":"ef31d922b8b3de15","type":"text","text":"## TODO:\n-Study Control Theory\n-Understand how to design flight vehicle\n-Study sensor and control surfaces needed\n-Work out numbers for flight vehicle:\n- weight\n- payload\n- dimensions\n-Calculate new thrust parameters for motor V2\n- Pc\n- ∆P\n- Mflow (ox & fuel)\n- orrifice area (ox & fuel)\n- chamber dimensions\n- material constraints\n- legal constraints","x":360,"y":-260,"width":360,"height":720}
+	],
+	"edges":[]
+}

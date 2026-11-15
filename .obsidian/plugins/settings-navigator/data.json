@@ -1,0 +1,82 @@
+{
+  "history": [
+    {
+      "tabId": "editor",
+      "timestamp": 1794100175944
+    },
+    {
+      "tabId": "appearance",
+      "timestamp": 1794100177262
+    },
+    {
+      "tabId": "plugins",
+      "timestamp": 1794100257729
+    },
+    {
+      "tabId": "interface",
+      "timestamp": 1794100444685
+    },
+    {
+      "tabId": "appearance",
+      "timestamp": 1794100445174
+    },
+    {
+      "tabId": "community-plugins",
+      "timestamp": 1794102913420,
+      "searchQuery": ""
+    },
+    {
+      "tabId": "hotkeys",
+      "timestamp": 1794183038666,
+      "searchQuery": ""
+    },
+    {
+      "tabId": "plugins",
+      "timestamp": 1794183039142
+    },
+    {
+      "tabId": "community-plugins",
+      "timestamp": 1794183040227,
+      "searchQuery": ""
+    },
+    {
+      "tabId": "plugins",
+      "timestamp": 1794183040961
+    },
+    {
+      "tabId": "copilot",
+      "timestamp": 1794183044015
+    },
+    {
+      "tabId": "appearance",
+      "timestamp": 1794183955581
+    },
+    {
+      "tabId": "obsidian-style-settings",
+      "timestamp": 1794184653562
+    },
+    {
+      "tabId": "appearance",
+      "timestamp": 1794184700016
+    },
+    {
+      "tabId": "community-plugins",
+      "timestamp": 1794598081035,
+      "searchQuery": ""
+    }
+  ],
+  "currentIndex": 14,
+  "lastTabId": "community-plugins",
+  "enableXButtons": true,
+  "enableBrowseButtons": true,
+  "browseDefaultInstalled": false,
+  "ctrlClickOpensGithub": false,
+  "foldStates": {},
+  "transparentNavBar": false,
+  "showTabLabel": 15,
+  "cacheScrollPositions": true,
+  "cacheSearchBar": true,
+  "enableFirstLetterNav": true,
+  "letterNavMode": "shift",
+  "savedSearchQueries": {}
+}
