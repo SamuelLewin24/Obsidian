@@ -3,5 +3,6 @@
   "accentColor": "#ffbdd7",
   "interfaceFontFamily": "Chalkboard,Noteworthy,American Typewriter",
   "translucency": true,
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "showRibbon": true
 }

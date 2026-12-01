@@ -6,7 +6,7 @@
       {
         "id": "afa80c1b084b6dc9",
         "type": "tabs",
-        "dimension": 84.27672955974843,
+        "dimension": 70.9119496855346,
         "children": [
           {
             "id": "250fc439691d1c49",
@@ -35,14 +35,54 @@
               "icon": "lucide-file",
               "title": "AP Physics II"
             }
+          },
+          {
+            "id": "ff072009a0414e2b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TODO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TODO"
+            }
+          },
+          {
+            "id": "1d9b7e1315471f3b",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/agenda-default.base",
+                "viewName": "Agenda"
+              },
+              "icon": "tasknotes-simple",
+              "title": "agenda-default"
+            }
+          },
+          {
+            "id": "438701f7c0c79673",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/mini-calendar-default.base",
+                "viewName": "Due"
+              },
+              "icon": "tasknotes-simple",
+              "title": "mini-calendar-default"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "749f90d6ddea3a68",
         "type": "tabs",
-        "dimension": 15.723270440251572,
+        "dimension": 29.08805031446541,
         "children": [
           {
             "id": "fe925245a05e72f4",
@@ -237,54 +277,55 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c9f7d9cd8d2285f2",
+  "active": "d82f9584a21a2b5d",
   "lastOpenFiles": [
-    "Personal/Food & Recipes/Caramel Banana Bread.md",
-    "Personal/Food & Recipes/Apple Cider Donut Muffins.md",
-    "School/AP Physics II.md",
-    "Personal/Food & Recipes/Apple Cider Cinamonrolls.md",
-    "Personal/Food & Recipes/Apple Cider Donut Focaccia.md",
-    "Personal/Food & Recipes/1-Todo.md",
-    "Personal/Food & Recipes/Creme Brulee Donuts.md",
-    "Personal/Food & Recipes/Cheesy Garlic Pumkin-loaf.md",
+    "Untitled.canvas",
+    "TaskNotes/Tasks/gym.md",
+    "TaskNotes/Tasks",
+    "TaskNotes/8 ➕.md",
+    "Seattle Childrens med stuff.md",
+    "School/attachements/Screenshot 2026-11-12 at 12.40.26 PM.png",
+    "School/attachements/Pasted image 20261112124029.png",
+    "School/attachements/Pasted image 20261112123959.png",
+    "School/attachements/Pasted image 20261112115111.png",
+    "Pre-calc Hw (other 2).md",
+    "Pre-calc HW (2).md",
+    "Physics HW.md",
+    "Personal/Rocket/Rocket.canvas",
+    "Personal/Rocket/Parameters & design.md",
+    "Personal/Rocket/Legality.md",
+    "Personal/Rocket/Control systems.md",
+    "Personal/Rocket",
+    "Personal/Health/Routine and accesibiity.md",
+    "Personal/Health/Meal Prep.md",
+    "Personal/Health/Diet and Skincare.md",
+    "Personal/Health",
+    "Gift Exchange planning!.md",
+    "2026-11-25.md",
     "Screenshot 2026-11-12 at 12.40.26 PM.png",
+    "Rocket/Rocket.canvas",
+    "Rocket/Parameters & design.md",
+    "Rocket/Legality.md",
+    "Rocket/Control systems.md",
+    "Rocket",
     "Pasted image 20261112124029.png",
     "Pasted image 20261112123959.png",
-    "Personal/Food & Recipes/Garlic Butter & Rosemary Focaccia.md",
-    "TODO.md",
     "Pasted image 20261112115111.png",
-    "School/attachements/Pasted image 20261112114857.png",
-    "School/CSP & CSA.md",
-    "School/attachements/Phase-Diagram.md",
-    "School/attachements/Drawing 2026-11-07 19.41.12.excalidraw.md",
-    "School/Precalc. and Calc..md",
-    "School/attachements/Pasted image 20261107203915.png",
-    "School/attachements/Pasted image 20261107214036.png",
-    "School/attachements/Pasted image 20261107204048.png",
-    "School/attachements/Pasted image 20261107180314.png",
-    "School/SAT Study and Prep.md",
-    "Rocket/Parameters & design.md",
-    "Rocket/Rocket.canvas",
-    "Rocket/Control systems.md",
-    "Personal/Gift Ideas.md",
-    "Personal/Writing/Unrequited Feelings.md",
-    "Rocket/Legality.md",
-    "School/attachements/Drawing 2026-11-07 22.42.08.excalidraw.md",
-    "School/attachements/Pasted image 20261107203107.png",
-    "Untitled.base",
-    "School/SAT English.md",
-    "School/SAT Math.md",
-    "School/attachements",
-    "School/Untitled.base",
-    "TaskNotes/Views/kanban-default.base",
-    "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Start Here.md",
-    "TaskNotes/Views/calendar-default.base",
-    "TaskNotes/Views/relationships.base",
-    "TaskNotes/Views/pomodoro-stats.base",
-    "TaskNotes/Views/tasks-default.base",
-    "TaskNotes/Views/mini-calendar-default.base",
     "Health/Routine and accesibiity.md",
-    "Health/Meal Prep.md"
+    "Health/Meal Prep.md",
+    "Health/Diet and Skincare.md",
+    "Health",
+    "TODO.md",
+    "School/AP Physics II.md",
+    "School/Precalc. and Calc..md",
+    "TaskNotes/Views/tasks-default.base",
+    "TaskNotes/Views/pomodoro-stats.base",
+    "TaskNotes/Views/mini-calendar-default.base",
+    "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Views/kanban-default.base",
+    "School/CSP & CSA.md",
+    "Personal/Shopping List.md",
+    "School/attachements/Pasted image 20261112114857.png",
+    "School/attachements/Pasted image 20261107203915.png"
   ]
 }
